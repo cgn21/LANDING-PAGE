@@ -1,0 +1,7 @@
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>Array.from(c.querySelectorAll(s));
+const navToggle=$('.nav-toggle'),nav=$('#navegacion');
+if(navToggle&&nav){navToggle.addEventListener('click',()=>{const o=nav.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(o));navToggle.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')});$$('.nav__link').forEach(l=>l.addEventListener('click',()=>{if(nav.classList.contains('open')){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false')}}))}
+const chips=$$('.chip'),cards=$$('.product-card');
+chips.forEach(ch=>{ch.addEventListener('click',()=>{const f=ch.dataset.filter;chips.forEach(c=>{const a=c===ch;c.classList.toggle('is-active',a);c.setAttribute('aria-pressed',String(a))});cards.forEach(card=>{if(f==='all')card.style.display='';else card.style.display=(card.dataset.category?.includes(f))?'':'none'})})});
+$$('.wishlist').forEach(b=>{b.addEventListener('click',()=>{const p=b.getAttribute('aria-pressed')==='true';b.setAttribute('aria-pressed',String(!p));b.textContent=p?'♡':'♥'})});
+const form=$('#form-newsletter');if(form){const e=$('#email'),m=$('#form-msg');form.addEventListener('submit',t=>{t.preventDefault();const v=e.value.trim(),ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);if(!ok){m.textContent='Por favor, escribe un email válido.';m.style.color='#8a2a46';e.focus();return}m.textContent='¡Gracias! Revisa tu bandeja (demo).';m.style.color='#2d6a4f';form.reset()})}

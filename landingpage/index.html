@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Charlotte Tilbury — Landing (demo educativa)</title>
+  <meta name="description" content="Landing responsive inspirada en Charlotte Tilbury con imágenes reales de productos y enlaces a la web oficial. HTML + CSS + JS vainilla." />
+  <meta name="theme-color" content="#5c0a28" />
+  <link rel="canonical" href="https://www.charlottetilbury.com/us" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Charlotte Tilbury — Landing (demo)" />
+  <meta property="og:description" content="Bestsellers con imágenes reales y enlaces oficiales." />
+  <meta property="og:image" content="https://www.sephora.com/productimages/sku/s2419786-main-zoom.jpg?imwidth=900" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <img class="brand__logo" src="assets/ct-logo.jpg" width="180" height="180" alt="Charlotte Tilbury (monograma CT)" />
+      </a>
+
+      <button class="nav-toggle" aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span class="sr-only">Menú</span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="navegacion" class="site-nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#bestsellers">Bestsellers</a></li>
+          <li><a class="nav__link" href="#ritual">Ritual</a></li>
+          <li><a class="nav__link" href="#guias">Guías</a></li>
+          <li><a class="nav__link" href="#newsletter">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--collage" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 id="hero-title">Brillo de alfombra roja, todos los días ✨</h1>
+          <p class="lead">Bestsellers icónicos & tonos Pillow Talk.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#bestsellers">Ver bestsellers</a>
+            <a class="btn btn--ghost" href="#guias">Consejos de uso</a>
+          </div>
+        </div>
+        <div class="hero__media collage">
+          <img class="collage__img collage__a" referrerpolicy="no-referrer" src="https://www.sephora.com/productimages/sku/s2419786-main-zoom.jpg?imwidth=900" alt="Hollywood Flawless Filter (packshot oficial)" width="700" height="900" loading="eager">
+          <img class="collage__img collage__b" src="assets/ct-logo.jpg" alt="Monograma CT (logo)" width="520" height="520" loading="eager">
+          <img class="collage__img collage__c" referrerpolicy="no-referrer" src="https://www.sephora.com/productimages/sku/s2368439-main-zoom.jpg?imwidth=900" alt="Airbrush Flawless Setting Spray (packshot oficial)" width="700" height="900" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="filters" aria-labelledby="filtros-title">
+      <div class="container">
+        <h2 id="filtros-title" class="section-title">Explorar por categoría</h2>
+        <div class="filters__row" role="toolbar" aria-label="Filtros de productos">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">Todo</button>
+          <button class="chip" data-filter="rostro" aria-pressed="false">Rostro</button>
+          <button class="chip" data-filter="labios" aria-pressed="false">Labios</button>
+          <button class="chip" data-filter="fijador" aria-pressed="false">Fijación</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="bestsellers" class="products" aria-labelledby="productos-title">
+      <div class="container">
+        <h2 id="productos-title" class="section-title">Bestsellers</h2>
+        <p class="muted">Packshots oficiales vía Sephora/Ulta. Enlaces a <strong>charlottetilbury.com</strong>.</p>
+
+        <ul class="product-grid" role="list">
+          <li class="product-card" data-category="rostro">
+            <a class="product-card__media" href="https://www.charlottetilbury.com/us/product/charlottes-magic-cream-30ml" target="_blank" rel="noopener">
+              <img referrerpolicy="no-referrer" src="https://www.sephora.com/productimages/sku/s2486272-main-zoom.jpg?imwidth=900" alt="Charlotte's Magic Cream — packshot oficial" loading="lazy" width="600" height="750">
+            </a>
+            <div class="product-card__body">
+              <h3 class="product-card__title">
+                <a href="https://www.charlottetilbury.com/us/product/charlottes-magic-cream-30ml" target="_blank" rel="noopener">Charlotte's Magic Cream</a>
+              </h3>
+              <p class="product-card__text">Hidratación y glow al instante.</p>
+              <div class="product-card__actions">
+                <a class="btn btn--sm btn--primary" href="https://www.charlottetilbury.com/us/product/charlottes-magic-cream-30ml" target="_blank" rel="noopener">Ver producto</a>
+                <button class="btn btn--sm btn--ghost wishlist" aria-pressed="false" aria-label="Añadir a favoritos">♡</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product-card" data-category="rostro">
+            <a class="product-card__media" href="https://www.charlottetilbury.com/us/products/makeup/face/hollywood-flawless-filter" target="_blank" rel="noopener">
+              <img referrerpolicy="no-referrer" src="https://www.sephora.com/productimages/sku/s2419786-main-zoom.jpg?imwidth=900" alt="Hollywood Flawless Filter — packshot oficial" loading="lazy" width="600" height="750">
+            </a>
+            <div class="product-card__body">
+              <h3 class="product-card__title">
+                <a href="https://www.charlottetilbury.com/us/products/makeup/face/hollywood-flawless-filter" target="_blank" rel="noopener">Hollywood Flawless Filter</a>
+              </h3>
+              <p class="product-card__text">Booster de glow multiuso.</p>
+              <div class="product-card__actions">
+                <a class="btn btn--sm btn--primary" href="https://www.charlottetilbury.com/us/products/makeup/face/hollywood-flawless-filter" target="_blank" rel="noopener">Ver producto</a>
+                <button class="btn btn--sm btn--ghost wishlist" aria-pressed="false" aria-label="Añadir a favoritos">♡</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product-card" data-category="labios">
+            <a class="product-card__media" href="https://www.charlottetilbury.com/us/product/matte-revolution-lipstick-pillowtalk" target="_blank" rel="noopener">
+              <img referrerpolicy="no-referrer" src="https://media.ulta.com/i/ulta/2619368?fmt=auto&h=900&w=900" alt="Matte Revolution — Pillow Talk (packshot oficial)" loading="lazy" width="600" height="750">
+            </a>
+            <div class="product-card__body">
+              <h3 class="product-card__title">
+                <a href="https://www.charlottetilbury.com/us/product/matte-revolution-lipstick-pillowtalk" target="_blank" rel="noopener">Pillow Talk — Matte Revolution</a>
+              </h3>
+              <p class="product-card__text">El nude rosado icónico.</p>
+              <div class="product-card__actions">
+                <a class="btn btn--sm btn--primary" href="https://www.charlottetilbury.com/us/product/matte-revolution-lipstick-pillowtalk" target="_blank" rel="noopener">Ver producto</a>
+                <button class="btn btn--sm btn--ghost wishlist" aria-pressed="false" aria-label="Añadir a favoritos">♡</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product-card" data-category="fijador">
+            <a class="product-card__media" href="https://www.charlottetilbury.com/us/product/airbrush-flawless-setting-spray" target="_blank" rel="noopener">
+              <img referrerpolicy="no-referrer" src="https://www.sephora.com/productimages/sku/s2368439-main-zoom.jpg?imwidth=900" alt="Airbrush Flawless Setting Spray — packshot oficial" loading="lazy" width="600" height="750">
+            </a>
+            <div class="product-card__body">
+              <h3 class="product-card__title">
+                <a href="https://www.charlottetilbury.com/us/product/airbrush-flawless-setting-spray" target="_blank" rel="noopener">Airbrush Flawless Setting Spray</a>
+              </h3>
+              <p class="product-card__text">Fijación ligera hasta 16h*.</p>
+              <div class="product-card__actions">
+                <a class="btn btn--sm btn--primary" href="https://www.charlottetilbury.com/us/product/airbrush-flawless-setting-spray" target="_blank" rel="noopener">Ver producto</a>
+                <button class="btn btn--sm btn--ghost wishlist" aria-pressed="false" aria-label="Añadir a favoritos">♡</button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="ritual" class="ritual" aria-labelledby="ritual-title">
+      <div class="container">
+        <h2 id="ritual-title" class="section-title">Ritual luminoso en 4 pasos</h2>
+        <ol class="steps">
+          <li><strong>Hidrata:</strong> <a href="https://www.charlottetilbury.com/us/product/charlottes-magic-cream-30ml" target="_blank" rel="noopener">Magic Cream</a>.</li>
+          <li><strong>Ilumina:</strong> <a href="https://www.charlottetilbury.com/us/products/makeup/face/hollywood-flawless-filter" target="_blank" rel="noopener">Flawless Filter</a>.</li>
+          <li><strong>Define labios:</strong> <a href="https://www.charlottetilbury.com/us/product/matte-revolution-lipstick-pillowtalk" target="_blank" rel="noopener">Pillow Talk</a>.</li>
+          <li><strong>Fija:</strong> <a href="https://www.charlottetilbury.com/us/product/airbrush-flawless-setting-spray" target="_blank" rel="noopener">Setting Spray</a>.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="guias" class="guides" aria-labelledby="guias-title">
+      <div class="container">
+        <h2 id="guias-title" class="section-title">Guías rápidas</h2>
+        <div class="guide-grid">
+          <article class="guide-card">
+            <img referrerpolicy="no-referrer" src="https://media.ulta.com/i/ulta/2619368?fmt=auto&h=900&w=900" alt="Labial Pillow Talk packshot" loading="lazy" width="600" height="600">
+            <h3 class="guide-card__title">Look Pillow Talk suave</h3>
+            <a class="btn btn--ghost" href="https://www.charlottetilbury.com/au/secrets/get-pillow-talk-look" target="_blank" rel="noopener">Ver guía oficial</a>
+          </article>
+          <article class="guide-card">
+            <img referrerpolicy="no-referrer" src="https://www.sephora.com/productimages/sku/s2368439-main-zoom.jpg?imwidth=900" alt="Setting Spray packshot" loading="lazy" width="600" height="900">
+            <h3 class="guide-card__title">Fijación que no se nota</h3>
+            <a class="btn btn--ghost" href="https://www.charlottetilbury.com/us/secrets/makeup-hacks-setting-spray" target="_blank" rel="noopener">Aprender más</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid" aria-label="Pie de página">
+      <!-- Footer vacío según tu petición -->
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
